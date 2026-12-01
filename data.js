@@ -115,6 +115,7 @@ window.OB = {
         { n: { ar: "الموقع", en: "Website" }, u: "https://www.mawardy.space" },
         { n: "Behance", u: "https://www.behance.net/mohamedalmawar" },
         { n: "Instagram", u: "https://www.instagram.com/justmo222" },
+        { n: "LinkedIn", u: "https://www.linkedin.com/in/mohamedalmawardy/" },
         { n: "WhatsApp", u: "https://wa.me/201065295984" },
       ],
     },
