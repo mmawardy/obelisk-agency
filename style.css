@@ -606,3 +606,6 @@ p { margin: 0; }
 .person .meta { margin: 0; padding: 0; background: none; }
 @media (max-width: 860px) { .person .ph { height: 320px; } }
 .p-visual img { width: 96%; max-height: 92%; object-fit: contain; object-position: bottom; }
+
+/* ===== v6: room for Arabic marks above letters (e.g. the shadda in صنّاع) ===== */
+.line { padding-block: .32em .18em; margin-block: -.32em -.18em; }
