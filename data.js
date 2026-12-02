@@ -13,8 +13,7 @@ window.OB = {
     { id: "facebook", name: "Facebook", url: "https://www.facebook.com/profile.php?id=61587095018152" },
     { id: "instagram", name: "Instagram", url: "https://instagram.com/obeliskagency1" },
     { id: "tiktok", name: "TikTok", url: "https://tiktok.com/@obelisk.agency" },
-    { id: "whatsapp", name: "WhatsApp", url: "https://wa.me/201557428828" },
-    { id: "linktree", name: "Linktree", url: "https://linktr.ee/obeliskagency" },
+    { id: "linkedin", name: "LinkedIn", url: "https://www.linkedin.com/company/obeliskmarketingagency" },
   ],
 
   // خصومات "صمّم باقتك": بتتحسب على عدد القطع (الموقع والأبلكيشن مش داخلين في العد ولا في الخصم)
