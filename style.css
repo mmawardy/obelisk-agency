@@ -609,3 +609,12 @@ p { margin: 0; }
 
 /* ===== v6: room for Arabic marks above letters (e.g. the shadda in صنّاع) ===== */
 .line { padding-block: .32em .18em; margin-block: -.32em -.18em; }
+
+/* ===== v7: social links ===== */
+.socials-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; justify-content: center; margin-top: 6px; }
+.socials-lbl { font-size: 14px; opacity: .7; }
+.socials { display: flex; gap: 10px; }
+.socials a { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; border: 1.5px solid rgba(246, 234, 221, .3); transition: background .3s, border-color .3s, transform .3s; }
+.socials a svg { width: 20px; height: 20px; fill: var(--cream); transition: fill .3s; }
+.socials a:hover { background: var(--orange); border-color: var(--orange); transform: translateY(-3px); }
+.socials a:hover svg { fill: var(--burgundy); }
